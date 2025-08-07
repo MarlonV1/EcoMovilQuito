@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "323712611851",
+    "project_id": "ecomovil2025a",
+    "storage_bucket": "ecomovil2025a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323712611851:android:a9bf16db77ea2e5a06f90e",
+        "android_client_info": {
+          "package_name": "com.grupo3.ecuamovil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpAVMbRMSdkZuqSxIXac77q-PKDBrEDMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

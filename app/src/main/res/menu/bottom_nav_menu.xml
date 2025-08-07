@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_planificar"
+        android:icon="@drawable/ic_plan"
+        android:title="Planificar" />
+
+    <item
+        android:id="@+id/nav_carpooling"
+        android:icon="@drawable/ic_carpool"
+        android:title="Carpooling" />
+
+    <item
+        android:id="@+id/nav_estadisticas"
+        android:icon="@drawable/ic_stats"
+        android:title="Estadísticas" />
+
+    <item
+        android:id="@+id/nav_recompensas"
+        android:icon="@drawable/ic_rewards"
+        android:title="Recompensas" />
+</menu>

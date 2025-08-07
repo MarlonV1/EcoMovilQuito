@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/recompensasScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:id="@+id/recompensasContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- TÍTULO -->
+        <TextView
+            android:id="@+id/tvRecompensasTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recompensas"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvSubtituloRecompensas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Canjea tus puntos por descuentos y beneficios exclusivos"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="24dp" />
+
+        <!-- BARRA DE PROGRESO -->
+        <TextView
+            android:id="@+id/tvNivelRecompensa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nivel Plata"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <ProgressBar
+            android:id="@+id/progresoRecompensas"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:max="1500"
+            android:progress="1247"
+            android:progressTint="#111111"
+            android:backgroundTint="#e0e0e0"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvProgresoTexto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Te faltan 253 puntos para desbloquear recompensas premium"
+            android:textSize="12sp"
+            android:textColor="#444444"
+            android:layout_marginBottom="24dp" />
+
+        <!-- RECOMPENSAS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="24dp">
+
+            <!-- Recompensa 1: Café Gratis -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp"
+                android:elevation="2dp"
+                android:backgroundTint="#F1FDF1">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Café Gratis"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#000000" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Café americano en Juan Valdez – 150 pts"
+                    android:textSize="14sp"
+                    android:textColor="#555555"
+                    android:layout_marginBottom="8dp" />
+
+                <Button
+                    android:id="@+id/btnCanjearCafe"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Canjear"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#000000" />
+            </LinearLayout>
+
+            <!-- Recompensa 2: Almuerzo Ejecutivo -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp"
+                android:elevation="2dp"
+                android:backgroundTint="#FFF8E1">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Almuerzo Ejecutivo"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#000000" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="En restaurantes aliados – 500 pts"
+                    android:textSize="14sp"
+                    android:textColor="#555555"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📍 La Mariscal"
+                    android:textSize="13sp"
+                    android:textColor="#777777" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🗓️ Válido por 45 días"
+                    android:textSize="13sp"
+                    android:textColor="#777777"
+                    android:layout_marginBottom="8dp" />
+
+                <Button
+                    android:id="@+id/btnCanjearAlmuerzo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Canjear"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#000000" />
+            </LinearLayout>
+
+            <!-- Recompensa 3: Descuento 15% Ropa -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp"
+                android:elevation="2dp"
+                android:backgroundTint="#F3E5F5">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Descuento 15% Ropa"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#000000" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="En tiendas Marathon Sports – 800 pts"
+                    android:textSize="14sp"
+                    android:textColor="#555555"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📍 Centros Comerciales"
+                    android:textSize="13sp"
+                    android:textColor="#777777" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🗓️ Válido por 60 días"
+                    android:textSize="13sp"
+                    android:textColor="#777777"
+                    android:layout_marginBottom="8dp" />
+
+                <Button
+                    android:id="@+id/btnCanjearDescuento"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Canjear"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#000000" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ¿CÓMO GANAR MÁS PUNTOS? -->
+        <TextView
+            android:id="@+id/tvGanarPuntos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿Cómo ganar más puntos?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="48dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:background="#E8F5E9"
+                android:text="+50 Usar transporte público"
+                android:textColor="#2E7D32"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:background="#E3F2FD"
+                android:text="+100 Usar BiciQ"
+                android:textColor="#1565C0"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:background="#F3E5F5"
+                android:text="+25 Compartir viaje"
+                android:textColor="#6A1B9A"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:background="#FFF3E0"
+                android:text="+150 Caminar al destino"
+                android:textColor="#EF6C00"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
